@@ -1,136 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="devcraftid Animated Cyber Developer Mascot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="devcraftid Developer Avatar">
   <defs>
     <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16" />
       <stop offset="100%" stop-color="#111827" />
     </linearGradient>
-    <radialGradient id="aura" cx="50%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#A371F7" stop-opacity="0.14" />
+    <radialGradient id="aura" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#58A6FF" />
-      <stop offset="50%" stop-color="#A371F7" />
-      <stop offset="100%" stop-color="#7EE787" />
-    </linearGradient>
-    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#162235" />
-      <stop offset="100%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#A371F7" />
     </linearGradient>
     <clipPath id="avatarClip">
-      <rect x="2" y="2" width="276" height="276" rx="18" />
-    </clipPath>
-    <clipPath id="screenClip">
-      <rect x="70" y="182" width="140" height="62" rx="6" />
+      <rect x="2" y="2" width="256" height="256" rx="18" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#avatarClip)">
-    <!-- Canvas & Aura -->
-    <rect width="280" height="280" fill="url(#cardDark)" />
-    <circle cx="140" cy="128" r="118" fill="url(#aura)">
-      <animate attributeName="r" values="108;124;108" dur="4s" repeatCount="indefinite" />
-    </circle>
+    <rect width="260" height="260" fill="url(#cardDark)" />
+    <circle cx="130" cy="120" r="105" fill="url(#aura)" />
+    <circle cx="130" cy="116" r="82" fill="none" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" opacity="0.6" />
 
-    <!-- Background Rotating Tech Ring -->
-    <circle cx="140" cy="122" r="92" fill="none" stroke="#30363D" stroke-width="1" stroke-dasharray="5 7">
-      <animateTransform attributeName="transform" type="rotate" from="0 140 122" to="360 140 122" dur="28s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="140" cy="122" r="76" fill="none" stroke="#58A6FF" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="10 8">
-      <animateTransform attributeName="transform" type="rotate" from="360 140 122" to="0 140 122" dur="18s" repeatCount="indefinite" />
-    </circle>
+    <!-- Minimal Code Tags -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+      <rect x="20" y="36" width="42" height="22" rx="6" fill="#161B22" stroke="#30363D" />
+      <text x="41" y="51" text-anchor="middle" fill="#79C0FF">&lt;/&gt;</text>
 
-    <!-- Floating Code Badges -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.4s" repeatCount="indefinite" />
-        <rect x="20" y="40" width="46" height="22" rx="6" fill="#161B22" stroke="#58A6FF" stroke-opacity="0.6" />
-        <text x="43" y="55" text-anchor="middle" fill="#79C0FF">&lt;/&gt;</text>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,7; 0,0" dur="3.8s" repeatCount="indefinite" />
-        <rect x="214" y="48" width="46" height="22" rx="6" fill="#161B22" stroke="#A371F7" stroke-opacity="0.6" />
-        <text x="237" y="63" text-anchor="middle" fill="#D2A8FF">{ }</text>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="2.9s" repeatCount="indefinite" />
-        <rect x="218" y="138" width="44" height="20" rx="6" fill="#161B22" stroke="#7EE787" stroke-opacity="0.6" />
-        <text x="240" y="152" text-anchor="middle" fill="#7EE787">$_</text>
-      </g>
+      <rect x="198" y="36" width="42" height="22" rx="6" fill="#161B22" stroke="#30363D" />
+      <text x="219" y="51" text-anchor="middle" fill="#D2A8FF">{ }</text>
     </g>
 
-    <!-- Floating Developer Character -->
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.2s" repeatCount="indefinite" />
+    <!-- Character (Calm, clean vector) -->
+    <path d="M 74 198 C 74 152 96 138 130 138 C 164 138 186 152 186 198 Z" fill="#161B22" stroke="#30363D" stroke-width="1.4" />
+    <path d="M 106 142 Q 130 160 154 142" fill="none" stroke="#58A6FF" stroke-width="1.8" stroke-opacity="0.6" />
 
-      <!-- Hoodie / Torso -->
-      <path d="M 82 212 C 82 162 106 148 140 148 C 174 148 198 162 198 212 Z" fill="#161B22" stroke="#30363D" stroke-width="1.5" />
-      <!-- Hoodie Collar & Glowing Accent -->
-      <path d="M 114 152 Q 140 172 166 152" fill="none" stroke="#58A6FF" stroke-width="2" stroke-opacity="0.7" />
+    <!-- Headphones & Hood -->
+    <path d="M 86 108 C 86 70 174 70 174 108" fill="none" stroke="#30363D" stroke-width="6.5" stroke-linecap="round" />
+    <rect x="94" y="76" width="72" height="68" rx="26" fill="#1F2937" stroke="#30363D" stroke-width="1.4" />
+    <rect x="101" y="86" width="58" height="48" rx="16" fill="#090D16" stroke="#21262D" stroke-width="1" />
 
-      <!-- Headphones Band -->
-      <path d="M 94 114 C 94 74 186 74 186 114" fill="none" stroke="#30363D" stroke-width="7" stroke-linecap="round" />
-      <path d="M 94 114 C 94 74 186 74 186 114" fill="none" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+    <!-- Clean Visor -->
+    <rect x="108" y="102" width="44" height="14" rx="7" fill="url(#visorGrad)" opacity="0.9" />
 
-      <!-- Head / Hood -->
-      <rect x="102" y="82" width="76" height="72" rx="28" fill="#1F2937" stroke="#30363D" stroke-width="1.5" />
-      <!-- Face Screen -->
-      <rect x="109" y="92" width="62" height="52" rx="18" fill="#090D16" stroke="#21262D" stroke-width="1" />
+    <rect x="81" y="96" width="12" height="28" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1.4" />
+    <rect x="167" y="96" width="12" height="28" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1.4" />
 
-      <!-- Cyber Visor / Glowing Eyes -->
-      <rect x="116" y="108" width="48" height="16" rx="8" fill="url(#visorGrad)" opacity="0.92">
-        <animate attributeName="opacity" values="0.92;0.65;0.92" dur="2.4s" repeatCount="indefinite" />
-      </rect>
-      <!-- Visor Scan Highlight -->
-      <rect x="118" y="110" width="12" height="12" rx="6" fill="#FFFFFF" opacity="0.45">
-        <animate attributeName="x" values="118;150;118" dur="2.6s" repeatCount="indefinite" />
-      </rect>
+    <!-- Laptop -->
+    <rect x="48" y="224" width="164" height="7" rx="3.5" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <rect x="62" y="164" width="136" height="62" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-width="1.2" stroke-opacity="0.65" />
+    <rect x="66" y="168" width="128" height="54" rx="5" fill="#101826" />
 
-      <!-- Headphone Ear Cups -->
-      <rect x="88" y="102" width="14" height="30" rx="6" fill="#161B22" stroke="#58A6FF" stroke-width="1.5" />
-      <rect x="178" y="102" width="14" height="30" rx="6" fill="#161B22" stroke="#A371F7" stroke-width="1.5" />
-      <circle cx="95" cy="117" r="2.5" fill="#7EE787">
-        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="185" cy="117" r="2.5" fill="#7EE787">
-        <animate attributeName="opacity" values="0.25;1;0.25" dur="1.4s" repeatCount="indefinite" />
-      </circle>
-    </g>
+    <!-- Clean Static Code Lines + Single Blinking Cursor -->
+    <rect x="76" y="178" width="42" height="3.5" rx="1.5" fill="#FF7B72" />
+    <rect x="122" y="178" width="50" height="3.5" rx="1.5" fill="#79C0FF" />
+    <rect x="84" y="189" width="70" height="3.5" rx="1.5" fill="#A5D6FF" />
+    <rect x="84" y="200" width="52" height="3.5" rx="1.5" fill="#7EE787" />
+    <rect x="140" y="200" width="32" height="3.5" rx="1.5" fill="#D2A8FF" />
+    <rect x="76" y="211" width="34" height="3.5" rx="1.5" fill="#58A6FF" />
+    <rect x="114" y="210" width="5" height="6" rx="1" fill="#79C0FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite" />
+    </rect>
 
-    <!-- Laptop / Cyber Terminal Desk -->
-    <rect x="52" y="244" width="176" height="8" rx="4" fill="#21262D" stroke="#30363D" stroke-width="1" />
-    <!-- Laptop Lid -->
-    <rect x="66" y="178" width="148" height="68" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-width="1.4" stroke-opacity="0.8" />
-    <rect x="70" y="182" width="140" height="60" rx="5" fill="url(#screenGlow)" />
-
-    <!-- Animated Scrolling Code Lines on Laptop -->
-    <g clip-path="url(#screenClip)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28" dur="3.5s" repeatCount="indefinite" />
-        <rect x="78" y="190" width="44" height="3.5" rx="1.5" fill="#FF7B72" />
-        <rect x="126" y="190" width="60" height="3.5" rx="1.5" fill="#79C0FF" />
-        <rect x="86" y="200" width="76" height="3.5" rx="1.5" fill="#A5D6FF" />
-        <rect x="86" y="210" width="54" height="3.5" rx="1.5" fill="#7EE787" />
-        <rect x="144" y="210" width="38" height="3.5" rx="1.5" fill="#D2A8FF" />
-        <rect x="78" y="220" width="66" height="3.5" rx="1.5" fill="#58A6FF" />
-        <rect x="86" y="230" width="84" height="3.5" rx="1.5" fill="#8B949E" />
-        <rect x="78" y="240" width="48" height="3.5" rx="1.5" fill="#7EE787" />
-        <rect x="130" y="240" width="52" height="3.5" rx="1.5" fill="#FFA657" />
-        <rect x="86" y="250" width="68" height="3.5" rx="1.5" fill="#79C0FF" />
-      </g>
-    </g>
-
-    <!-- Laptop Center Emblem -->
-    <circle cx="140" cy="212" r="5" fill="#58A6FF" opacity="0.22">
-      <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- Bottom Status Strip -->
-    <text x="140" y="268" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="1.2">
-      DEVCRAFTID · ONLINE
+    <text x="130" y="248" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="1.2">
+      DEVCRAFTID
     </text>
   </g>
 
-  <rect x="1" y="1" width="278" height="278" rx="18" fill="none" stroke="#30363D" stroke-width="1.2" />
+  <rect x="1" y="1" width="258" height="258" rx="18" fill="none" stroke="#30363D" stroke-width="1.2" />
 </svg>
