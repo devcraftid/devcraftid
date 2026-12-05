@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="Developer Specification Terminal Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#11161F" />
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#A371F7" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#7EE787" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="838" height="338" rx="12" fill="url(#termBg)" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Window Titlebar -->
+  <path d="M 1 13 Q 1 1 13 1 L 827 1 Q 839 1 839 13 L 839 38 L 1 38 Z" fill="#161B22" />
+  <line x1="1" y1="38" x2="839" y2="38" stroke="#30363D" stroke-width="1" />
+  <rect x="1" y="1" width="838" height="2" rx="1" fill="url(#topHighlight)" opacity="0.65" />
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56" />
+  <circle cx="42" cy="20" r="5.5" fill="#FFBD2E" />
+  <circle cx="60" cy="20" r="5.5" fill="#27C93F" />
+
+  <!-- Window Title -->
+  <text x="420" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8B949E">
+    fadel@arch-node: ~/developer.profile.ts
+  </text>
+
+  <!-- Status Pill on Right -->
+  <rect x="722" y="10" width="100" height="20" rx="10" fill="#0D1117" stroke="#30363D" />
+  <circle cx="735" cy="20" r="3.5" fill="#3FB950">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="745" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#7EE787">
+    ONLINE
+  </text>
+
+  <!-- Line Numbers Gutter -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#484F58" text-anchor="end">
+    <text x="38" y="68">01</text>
+    <text x="38" y="90">02</text>
+    <text x="38" y="112">03</text>
+    <text x="38" y="134">04</text>
+    <text x="38" y="156">05</text>
+    <text x="38" y="178">06</text>
+    <text x="38" y="200">07</text>
+    <text x="38" y="222">08</text>
+    <text x="38" y="244">09</text>
+    <text x="38" y="266">10</text>
+    <text x="38" y="288">11</text>
+    <text x="38" y="310">12</text>
+  </g>
+  <line x1="52" y1="48" x2="52" y2="322" stroke="#21262D" stroke-width="1" />
+
+  <!-- Syntax Highlighted TypeScript Spec -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <text x="68" y="68"><tspan fill="#FF7B72">export const</tspan> <tspan fill="#79C0FF">developer</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#FFA657">EngineerProfile</tspan> <tspan fill="#C9D1D9">=</tspan> <tspan fill="#C9D1D9">{</tspan></text>
+
+    <text x="88" y="90"><tspan fill="#79C0FF">name</tspan><tspan fill="#8B949E">      :</tspan> <tspan fill="#A5D6FF">"Fadel Ripai"</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="112"><tspan fill="#79C0FF">handle</tspan><tspan fill="#8B949E">    :</tspan> <tspan fill="#A5D6FF">"@Fadel-Ripai"</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="134"><tspan fill="#79C0FF">role</tspan><tspan fill="#8B949E">      :</tspan> <tspan fill="#A5D6FF">"Information Systems Student &amp; Software Developer"</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="156"><tspan fill="#79C0FF">location</tspan><tspan fill="#8B949E">  :</tspan> <tspan fill="#A5D6FF">"Indonesia (UTC+7)"</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="178"><tspan fill="#79C0FF">domains</tspan><tspan fill="#8B949E">   :</tspan> <tspan fill="#C9D1D9">[</tspan><tspan fill="#A5D6FF">"Full-Stack Web"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Cross-Platform Mobile"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Distributed Backends"</tspan><tspan fill="#C9D1D9">]</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="200"><tspan fill="#79C0FF">coreStack</tspan><tspan fill="#8B949E"> :</tspan> <tspan fill="#C9D1D9">[</tspan><tspan fill="#A5D6FF">"TypeScript"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Next.js"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Go"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Flutter"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"PostgreSQL"</tspan><tspan fill="#C9D1D9">]</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="222"><tspan fill="#79C0FF">principles</tspan><tspan fill="#8B949E">:</tspan> <tspan fill="#C9D1D9">[</tspan><tspan fill="#A5D6FF">"Clean Architecture"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Type Safety"</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">"Observability"</tspan><tspan fill="#C9D1D9">]</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="244"><tspan fill="#79C0FF">exploring</tspan><tspan fill="#8B949E"> :</tspan> <tspan fill="#A5D6FF">"System Design, Event-Driven Microservices &amp; Cloud-Native"</tspan><tspan fill="#8B949E">,</tspan></text>
+
+    <text x="88" y="266"><tspan fill="#79C0FF">contact</tspan><tspan fill="#8B949E">   :</tspan> <tspan fill="#A5D6FF">"fadelripai@gmail.com"</tspan></text>
+
+    <text x="68" y="288"><tspan fill="#C9D1D9">}</tspan> <tspan fill="#FF7B72">as const</tspan><tspan fill="#8B949E">;</tspan></text>
+
+    <text x="68" y="310"><tspan fill="#7EE787">$</tspan> <tspan fill="#8B949E">npx tsx verify-architecture.ts</tspan> <tspan fill="#7EE787">--strict</tspan></text>
+  </g>
+
+  <!-- Blinking Terminal Cursor -->
+  <rect x="444" y="298" width="8" height="15" rx="1.5" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>

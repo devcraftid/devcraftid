@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Fadel Ripai - Software Developer Hero Banner">
+  <defs>
+    <!-- Deep Dark Canvas Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <!-- Subtle Ambient Glow -->
+    <radialGradient id="glowBlue" cx="22%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="82%" cy="65%" r="48%">
+      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Accent Gradient -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#58A6FF" />
+      <stop offset="65%" stop-color="#A371F7" />
+      <stop offset="100%" stop-color="#7EE787" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E6EDF3" />
+      <stop offset="100%" stop-color="#79C0FF" />
+    </linearGradient>
+
+    <!-- Architectural Micro-Grid -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <!-- Scanline / Signal Clip -->
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="276" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Canvas -->
+    <rect width="1200" height="280" fill="url(#bgGrad)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+    <rect width="1200" height="280" fill="url(#glowBlue)" />
+    <rect width="1200" height="280" fill="url(#glowPurple)" />
+
+    <!-- Geometric System Nodes (Right Side Decoration) -->
+    <g stroke="#30363D" stroke-width="1" fill="none" opacity="0.65">
+      <circle cx="980" cy="140" r="88" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 980 140" to="360 980 140" dur="48s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="980" cy="140" r="56" stroke="#58A6FF" stroke-opacity="0.35" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="360 980 140" to="0 980 140" dur="30s" repeatCount="indefinite" />
+      </circle>
+      <line x1="870" y1="140" x2="1090" y2="140" stroke-opacity="0.3" />
+      <line x1="980" y1="30" x2="980" y2="250" stroke-opacity="0.3" />
+    </g>
+
+    <!-- Floating System Nodes -->
+    <g fill="#58A6FF">
+      <circle cx="980" cy="140" r="5" fill="#79C0FF" />
+      <circle cx="1036" cy="140" r="3.5" fill="#7EE787" />
+      <circle cx="940" cy="100" r="3" fill="#A371F7" />
+      <circle cx="1015" cy="195" r="3" fill="#58A6FF" />
+    </g>
+
+    <!-- Animated Signal Pulse along Top Edge -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accentLine)" />
+    <circle cx="0" cy="1" r="2.5" fill="#79C0FF">
+      <animate attributeName="cx" values="0;1200" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Left Content Block -->
+    <!-- Top Pill Badge -->
+    <g transform="translate(64, 48)">
+      <rect x="0" y="0" width="276" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#3FB950">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="30" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C9D1D9" letter-spacing="0.8">
+        SYSTEMS · FULL-STACK · MOBILE
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.2">
+      Fadel Ripai
+    </text>
+
+    <!-- Role & Architecture Tagline -->
+    <text x="66" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" fill="#8B949E">
+      <tspan fill="#58A6FF">&gt;_</tspan> Information Systems Student  <tspan fill="#30363D">|</tspan>  Software Engineer  <tspan fill="#30363D">|</tspan>  <tspan fill="#7EE787">Indonesia</tspan>
+    </text>
+
+    <!-- Micro Telemetry Chips -->
+    <g transform="translate(64, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <rect x="0" y="0" width="144" height="28" rx="6" fill="#161B22" stroke="#30363D" />
+      <text x="12" y="18" fill="#8B949E">STACK <tspan fill="#79C0FF" font-weight="600">TS · Go · Dart</tspan></text>
+
+      <rect x="156" y="0" width="174" height="28" rx="6" fill="#161B22" stroke="#30363D" />
+      <text x="168" y="18" fill="#8B949E">FOCUS <tspan fill="#A371F7" font-weight="600">Clean Architecture</tspan></text>
+
+      <rect x="342" y="0" width="142" height="28" rx="6" fill="#161B22" stroke="#30363D" />
+      <text x="354" y="18" fill="#8B949E">BUILD <tspan fill="#7EE787" font-weight="600">Cloud-Native</tspan></text>
+    </g>
+
+    <!-- Subtle Bottom Accent -->
+    <rect x="64" y="256" width="1072" height="1" fill="url(#accentLine)" opacity="0.45" />
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#30363D" stroke-width="1.2" />
+</svg>
