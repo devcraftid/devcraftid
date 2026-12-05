@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const USERNAME = process.env.GITHUB_USERNAME || "Fadel-Ripai";
+const USERNAME = process.env.GITHUB_USERNAME || "devcraftid";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const README_PATH = path.resolve(process.cwd(), "README.md");
 
